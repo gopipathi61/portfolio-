@@ -1,0 +1,45 @@
+:root {
+  /* Deep Navy & Neon Cyan Portfolio Palette */
+  --bg-primary: #081b29;
+  --bg-secondary: #0a2133;
+  --bg-nav: rgba(5, 17, 41, 0.76);
+  --bg-card: rgba(12, 38, 60, 0.74);
+  --bg-card-hover: rgba(16, 49, 77, 0.88);
+  --bg-glass: rgba(5, 17, 41, 0.85);
+
+  /* Text Hierarchy */
+  --text-primary: #ffffff;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+
+  /* Neon Accents */
+  --accent-cyan: #00eeff;
+  --accent-indigo: #b935ff;
+  --accent-emerald: #00eeff;
+  --accent-amber: #fbbf24;
+  --accent-gradient: linear-gradient(135deg, #00eeff 0%, #b935ff 100%);
+
+  /* Borders & Glows */
+  --border-subtle: rgba(0, 238, 255, 0.2);
+  --border-accent: rgba(0, 238, 255, 0.7);
+  --shadow-sm: 0 6px 20px rgba(2, 10, 20, 0.45);
+  --shadow-lg: 0 18px 42px rgba(2, 10, 20, 0.65);
+  --glow-cyan: 0 0 22px rgba(0, 238, 255, 0.45);
+
+  /* Typography */
+  --font-display: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Radii & Spacing */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-full: 9999px;
+  --container-max: 1180px;
+  --nav-height: 72px;
+
+  /* Transitions */
+  --transition-fast: 180ms cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-base: 280ms cubic-bezier(0.22, 1, 0.36, 1);
+}

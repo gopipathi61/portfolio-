@@ -1,0 +1,429 @@
+/* ================= CINEMATIC 3D ANIMATIONS & MOTION SYSTEM ================= */
+
+/* Top Scroll Progress Bar */
+.scroll-progress-track {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  z-index: 90;
+  background: rgba(0, 238, 255, 0.08);
+  pointer-events: none;
+}
+
+.scroll-progress-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #00eeff 0%, #b935ff 55%, #00eeff 100%);
+  box-shadow: 0 0 12px rgba(0, 238, 255, 0.85);
+  transition: width 80ms linear;
+}
+
+/* Cinematic Ambient Backdrop Layers */
+.cinematic-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.cinematic-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0.75;
+}
+
+.cinematic-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(95px);
+  opacity: 0.28;
+  will-change: transform;
+  animation: floatOrb 16s ease-in-out infinite alternate;
+}
+
+.cinematic-orb-1 {
+  width: 460px;
+  height: 460px;
+  top: -110px;
+  left: -90px;
+  background: radial-gradient(circle, rgba(0, 238, 255, 0.55) 0%, transparent 70%);
+}
+
+.cinematic-orb-2 {
+  width: 520px;
+  height: 520px;
+  top: 28%;
+  right: -140px;
+  background: radial-gradient(circle, rgba(185, 53, 255, 0.45) 0%, transparent 70%);
+  animation-delay: -5s;
+}
+
+.cinematic-orb-3 {
+  width: 420px;
+  height: 420px;
+  bottom: -120px;
+  left: 28%;
+  background: radial-gradient(circle, rgba(0, 238, 255, 0.35) 0%, transparent 70%);
+  animation-delay: -9s;
+}
+
+.cinematic-vignette {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at center, transparent 52%, rgba(2, 9, 18, 0.72) 100%),
+    linear-gradient(
+      180deg,
+      rgba(5, 17, 41, 0.25) 0%,
+      transparent 20%,
+      transparent 80%,
+      rgba(5, 17, 41, 0.45) 100%
+    );
+}
+
+/* Elevate App Content Above Backdrop */
+.app-shell > header,
+.app-shell > main,
+.app-shell > footer {
+  position: relative;
+  z-index: 1;
+}
+
+/* ================= SCROLL REVEAL (CINEMATIC 3D ENTRANCE) ================= */
+.reveal {
+  opacity: 0;
+  will-change: transform, opacity;
+  transition:
+    opacity 780ms cubic-bezier(0.16, 1, 0.3, 1),
+    transform 880ms cubic-bezier(0.16, 1, 0.3, 1),
+    filter 780ms cubic-bezier(0.16, 1, 0.3, 1);
+  transition-delay: var(--reveal-delay, 0ms);
+  filter: blur(4px);
+}
+
+.reveal-up {
+  transform: perspective(1000px) translate3d(0, 42px, -30px) rotateX(8deg);
+}
+
+.reveal-left {
+  transform: perspective(1000px) translate3d(-48px, 0, -20px) rotateY(8deg);
+}
+
+.reveal-right {
+  transform: perspective(1000px) translate3d(48px, 0, -20px) rotateY(-8deg);
+}
+
+.reveal-zoom {
+  transform: perspective(1000px) scale(0.92) translateZ(-40px);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  filter: blur(0);
+  transform: perspective(1000px) translate3d(0, 0, 0) rotateX(0) rotateY(0) scale(1);
+}
+
+/* ================= HERO ENTRANCE STAGGER ================= */
+@keyframes heroSlideUp {
+  0% {
+    opacity: 0;
+    filter: blur(6px);
+    transform: perspective(900px) translate3d(0, 32px, -24px) rotateX(7deg);
+  }
+  100% {
+    opacity: 1;
+    filter: blur(0);
+    transform: perspective(900px) translate3d(0, 0, 0) rotateX(0);
+  }
+}
+
+.hero-stagger-1 {
+  animation: heroSlideUp 700ms cubic-bezier(0.16, 1, 0.3, 1) 80ms both;
+}
+
+.hero-stagger-2 {
+  animation: heroSlideUp 750ms cubic-bezier(0.16, 1, 0.3, 1) 180ms both;
+}
+
+.hero-stagger-3 {
+  animation: heroSlideUp 800ms cubic-bezier(0.16, 1, 0.3, 1) 280ms both;
+}
+
+.hero-stagger-4 {
+  animation: heroSlideUp 850ms cubic-bezier(0.16, 1, 0.3, 1) 380ms both;
+}
+
+.hero-stagger-5 {
+  animation: heroSlideUp 900ms cubic-bezier(0.16, 1, 0.3, 1) 480ms both;
+}
+
+.hero-stagger-6 {
+  animation: heroSlideUp 950ms cubic-bezier(0.16, 1, 0.3, 1) 580ms both;
+}
+
+/* ================= 3D INTERACTIVE TILT CARDS ================= */
+.tilt-wrapper {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  perspective: 1100px;
+  transform-style: preserve-3d;
+}
+
+.tilt-card {
+  position: relative;
+  flex: 1;
+  width: 100%;
+  transform-style: preserve-3d;
+  transition: transform 240ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 260ms ease;
+  will-change: transform;
+}
+
+.tilt-glare {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 260ms ease;
+  background: radial-gradient(
+    360px circle at var(--glare-x, 50%) var(--glare-y, 50%),
+    rgba(0, 238, 255, 0.16),
+    rgba(185, 53, 255, 0.06) 40%,
+    transparent 70%
+  );
+  z-index: 2;
+}
+
+.tilt-wrapper:hover .tilt-glare {
+  opacity: 1;
+}
+
+.tilt-depth-1 {
+  transform: translateZ(18px);
+}
+
+/* ================= 3D AVATAR ORBITAL RINGS ================= */
+.neon-avatar-3d-stage {
+  perspective: 1200px;
+  transform-style: preserve-3d;
+}
+
+.neon-avatar-wrap {
+  transform-style: preserve-3d;
+  transition: transform 320ms cubic-bezier(0.22, 1, 0.36, 1);
+  animation: floatAvatar 6.5s ease-in-out infinite;
+}
+
+.neon-orbit-ring {
+  position: absolute;
+  inset: -24px;
+  border-radius: 50%;
+  border: 1.5px dashed rgba(0, 238, 255, 0.42);
+  pointer-events: none;
+  z-index: 0;
+  animation: orbitSpin 18s linear infinite;
+}
+
+.neon-orbit-ring-2 {
+  position: absolute;
+  inset: -40px;
+  border-radius: 50%;
+  border: 1px solid rgba(185, 53, 255, 0.28);
+  pointer-events: none;
+  z-index: 0;
+  animation: orbitTiltSpin 14s linear infinite reverse;
+}
+
+.neon-orbit-dot {
+  position: absolute;
+  top: -5px;
+  left: 50%;
+  width: 10px;
+  height: 10px;
+  margin-left: -5px;
+  border-radius: 50%;
+  background: #00eeff;
+  box-shadow: 0 0 14px #00eeff, 0 0 28px rgba(0, 238, 255, 0.8);
+}
+
+.neon-orbit-ring-2 .neon-orbit-dot {
+  background: #e879f9;
+  box-shadow: 0 0 14px #e879f9, 0 0 28px rgba(185, 53, 255, 0.8);
+}
+
+/* ================= KEYFRAMES ================= */
+@keyframes floatOrb {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(38px, -28px, 0) scale(1.08);
+  }
+  100% {
+    transform: translate3d(-24px, 32px, 0) scale(0.95);
+  }
+}
+
+@keyframes floatAvatar {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) rotateX(0deg) rotateY(0deg);
+  }
+  50% {
+    transform: translate3d(0, -12px, 14px) rotateX(2deg) rotateY(-2deg);
+  }
+}
+
+@keyframes orbitSpin {
+  0% {
+    transform: rotateZ(0deg) rotateX(64deg) rotateY(14deg);
+  }
+  100% {
+    transform: rotateZ(360deg) rotateX(64deg) rotateY(14deg);
+  }
+}
+
+@keyframes orbitTiltSpin {
+  0% {
+    transform: rotateZ(0deg) rotateX(70deg) rotateY(-22deg);
+  }
+  100% {
+    transform: rotateZ(360deg) rotateX(70deg) rotateY(-22deg);
+  }
+}
+
+@keyframes pulseAura {
+  0%,
+  100% {
+    opacity: 0.78;
+    transform: scale(0.98);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.05);
+  }
+}
+
+.neon-avatar-aura {
+  animation: pulseAura 4.5s ease-in-out infinite;
+}
+
+/* Cinematic Button Light Sweep */
+.btn-primary {
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-primary::after {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -75%;
+  width: 45%;
+  height: 200%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.45),
+    transparent
+  );
+  transform: skewX(-22deg);
+  transition: left 550ms ease;
+}
+
+.btn-primary:hover::after {
+  left: 135%;
+}
+
+/* Skill Bar Shimmer & Animated Fill */
+.skill-bar-fill {
+  position: relative;
+  overflow: hidden;
+  transform-origin: left center;
+  transform: scaleX(0);
+  transition: transform 1100ms cubic-bezier(0.16, 1, 0.3, 1) 180ms;
+}
+
+.reveal.is-visible .skill-bar-fill {
+  transform: scaleX(1);
+}
+
+.skill-bar-fill::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.45) 50%,
+    transparent 100%
+  );
+  animation: shimmerBar 2.6s ease-in-out infinite;
+}
+
+@keyframes shimmerBar {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+@media (max-width: 640px) {
+  .neon-orbit-ring {
+    inset: -14px;
+  }
+
+  .neon-orbit-ring-2 {
+    inset: -24px;
+  }
+}
+
+/* Touch / Mobile Safety: keep 3D cards flat on tap */
+@media (hover: none), (pointer: coarse) {
+  .tilt-card {
+    transform: none !important;
+  }
+
+  .tilt-glare {
+    display: none;
+  }
+}
+
+/* ================= REDUCED MOTION ACCESSIBILITY ================= */
+@media (prefers-reduced-motion: reduce) {
+  .reveal,
+  .hero-stagger-1,
+  .hero-stagger-2,
+  .hero-stagger-3,
+  .hero-stagger-4,
+  .hero-stagger-5,
+  .hero-stagger-6 {
+    opacity: 1 !important;
+    filter: none !important;
+    transform: none !important;
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .cinematic-orb,
+  .neon-avatar-wrap,
+  .neon-orbit-ring,
+  .neon-orbit-ring-2,
+  .neon-avatar-aura,
+  .skill-bar-fill::after {
+    animation: none !important;
+  }
+
+  .tilt-card {
+    transform: none !important;
+  }
+}

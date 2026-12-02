@@ -1,0 +1,77 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 4034 >>
+stream
+0.06 0.08 0.12 rg BT /F2 20 Tf 50 758 Td (PATHI VENKATA GOPI) Tj ET
+0.24 0.29 0.37 rg BT /F1 10 Tf 50 741 Td (Full-Stack Developer  |  Phone: 6300580601  |  Email: pathigopi61@gmail.com) Tj ET
+0.24 0.29 0.37 rg BT /F1 9.2 Tf 50 728 Td (GitHub: github.com/gopipathi61  |  LinkedIn: linkedin.com/in/venkata-gopi-pathi-80956b222) Tj ET
+0.04 0.34 0.58 RG 0.8 w 50 718 m 562 718 l S
+0.04 0.34 0.58 rg BT /F2 11 Tf 50 705 Td (SUMMARY) Tj ET
+0.78 0.82 0.88 RG 0.8 w 50 701 m 562 701 l S
+0.12 0.14 0.18 rg BT /F1 9.5 Tf 50 687 Td (Experienced Full-Stack Developer with 1 year of hands-on experience developing modern,) Tj ET
+0.12 0.14 0.18 rg BT /F1 9.5 Tf 50 674 Td (responsive web applications using HTML, CSS, JavaScript, Python, Django, and React.js.) Tj ET
+0.12 0.14 0.18 rg BT /F1 9.5 Tf 50 661 Td (Worked at YGR Global IT Services, building efficient backend systems, user-friendly) Tj ET
+0.12 0.14 0.18 rg BT /F1 9.5 Tf 50 648 Td (interfaces, debugging UI/UX, and optimizing performance in collaborative team environments.) Tj ET
+0.04 0.34 0.58 rg BT /F2 11 Tf 50 630 Td (SKILLS) Tj ET
+0.78 0.82 0.88 RG 0.8 w 50 626 m 562 626 l S
+0.12 0.14 0.18 rg BT /F1 9.5 Tf 50 612 Td (Frontend: HTML5, CSS3, Bootstrap, JavaScript \(ES6+\), React.js) Tj ET
+0.12 0.14 0.18 rg BT /F1 9.5 Tf 50 599 Td (Backend: Python, Django) Tj ET
+0.12 0.14 0.18 rg BT /F1 9.5 Tf 50 586 Td (Web Development: Responsive Web Design, UI/UX Debugging, Cross-Browser Compatibility) Tj ET
+0.04 0.34 0.58 rg BT /F2 11 Tf 50 568 Td (EXPERIENCE) Tj ET
+0.78 0.82 0.88 RG 0.8 w 50 564 m 562 564 l S
+0.12 0.14 0.18 rg BT /F2 10 Tf 50 550 Td (Full-Stack Developer \(Python, Django & React\)  -  YGR Global IT Services) Tj ET
+0.32 0.37 0.45 rg BT /F1 9.5 Tf 468 550 Td (1 Year Experience) Tj ET
+0.12 0.14 0.18 rg BT /F1 9.2 Tf 60 537 Td (- Built responsive full-stack web apps with Python, Django, React.js, JavaScript, HTML & CSS.) Tj ET
+0.12 0.14 0.18 rg BT /F1 9.2 Tf 60 524.5 Td (- Delivered client web projects including Amma Organics, Customer Care Vizag, and Auxeron Energies.) Tj ET
+0.04 0.34 0.58 rg BT /F2 11 Tf 50 506.5 Td (EDUCATION) Tj ET
+0.78 0.82 0.88 RG 0.8 w 50 502.5 m 562 502.5 l S
+0.12 0.14 0.18 rg BT /F2 9.5 Tf 50 488.5 Td (Krishna University College of Engineering & Technology, Machilipatnam - B.Tech \(CSE\)) Tj ET
+0.32 0.37 0.45 rg BT /F1 9 Tf 505 488.5 Td (2019 - 2022) Tj ET
+0.12 0.14 0.18 rg BT /F1 9 Tf 60 476 Td (CGPA: 7.2 / 10) Tj ET
+0.12 0.14 0.18 rg BT /F2 9.5 Tf 50 462 Td (Government Polytechnic, Addanki - Diploma \(CME\)  |  Percentage: 66.6%) Tj ET
+0.32 0.37 0.45 rg BT /F1 9 Tf 505 462 Td (2016 - 2019) Tj ET
+0.12 0.14 0.18 rg BT /F2 9.5 Tf 50 448 Td (St. Paul's High School, Phirangipuram - SSC) Tj ET
+0.32 0.37 0.45 rg BT /F1 9 Tf 505 448 Td (2015 - 2016) Tj ET
+0.04 0.34 0.58 rg BT /F2 11 Tf 50 430 Td (PROJECTS) Tj ET
+0.78 0.82 0.88 RG 0.8 w 50 426 m 562 426 l S
+0.12 0.14 0.18 rg BT /F2 9.5 Tf 50 412 Td (AMMA ORGANICS - Web Application  \(https://ammaorganicfoods.com/\)) Tj ET
+0.12 0.14 0.18 rg BT /F1 9.2 Tf 60 399.5 Td (- Full-stack web app built with HTML, CSS, JavaScript, Python & Django with dynamic backend logic.) Tj ET
+0.12 0.14 0.18 rg BT /F2 9.5 Tf 50 384.5 Td (CUSTOMER CARE VIZAG  \(https://vizagcustomer-care.com/\)) Tj ET
+0.12 0.14 0.18 rg BT /F1 9.2 Tf 60 372 Td (- Responsive interior design website built with HTML, CSS & JavaScript with interactive UI & clean UX.) Tj ET
+0.12 0.14 0.18 rg BT /F2 9.5 Tf 50 357 Td (AUXERON ENERGIES  \(https://auxeronenergies.com/\)) Tj ET
+0.12 0.14 0.18 rg BT /F1 9.2 Tf 60 344.5 Td (- Responsive frontend website with interactive JS navigation, accessibility & cross-browser support.) Tj ET
+0.04 0.34 0.58 rg BT /F2 11 Tf 50 326.5 Td (STRENGTHS) Tj ET
+0.78 0.82 0.88 RG 0.8 w 50 322.5 m 562 322.5 l S
+0.12 0.14 0.18 rg BT /F1 9.2 Tf 60 308.5 Td (- Strong in responsive web design  |  Good at debugging and improving UI/UX) Tj ET
+0.12 0.14 0.18 rg BT /F1 9.2 Tf 60 296 Td (- Full-stack development \(JavaScript, React.js, Python, Django\)  |  Problem-solving and teamwork) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+4482
+%%EOF
