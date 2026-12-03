@@ -14,8 +14,9 @@
 
   /* Neon Accents */
   --accent-cyan: #00eeff;
+  --accent-green: #4ade80;
   --accent-indigo: #b935ff;
-  --accent-emerald: #00eeff;
+  --accent-emerald: #4ade80;
   --accent-amber: #fbbf24;
   --accent-gradient: linear-gradient(135deg, #00eeff 0%, #b935ff 100%);
 

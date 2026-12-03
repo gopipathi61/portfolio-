@@ -151,29 +151,29 @@ svg {
 }
 
 .btn-primary {
-  background: var(--accent-cyan);
-  color: #081b29;
-  box-shadow: 0 0 18px rgba(0, 238, 255, 0.55);
+  background: linear-gradient(135deg, #4ade80 0%, #86efac 100%);
+  color: #052e16;
+  box-shadow: 0 0 18px rgba(74, 222, 128, 0.52);
 }
 
 .btn-primary:hover {
   transform: translateY(-2px);
   box-shadow:
-    0 0 10px #00eeff,
-    0 0 28px rgba(0, 238, 255, 0.75),
-    0 0 50px rgba(0, 238, 255, 0.35);
+    0 0 10px #4ade80,
+    0 0 28px rgba(74, 222, 128, 0.72),
+    0 0 50px rgba(134, 239, 172, 0.38);
 }
 
 .btn-secondary {
   background: transparent;
-  color: var(--accent-cyan);
-  border: 2px solid var(--accent-cyan);
+  color: var(--accent-green);
+  border: 2px solid var(--accent-green);
 }
 
 .btn-secondary:hover {
-  background: var(--accent-cyan);
-  color: #081b29;
-  box-shadow: 0 0 20px rgba(0, 238, 255, 0.5);
+  background: var(--accent-green);
+  color: #052e16;
+  box-shadow: 0 0 20px rgba(74, 222, 128, 0.52);
   transform: translateY(-2px);
 }
 
