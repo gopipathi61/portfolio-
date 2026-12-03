@@ -73,55 +73,6 @@
   border-width: 1.5px;
 }
 
-.mobile-menu-btn {
-  display: none;
-  width: 40px;
-  height: 40px;
-  border-radius: var(--radius-sm);
-  border: 1px solid var(--border-subtle);
-  background: rgba(8, 27, 41, 0.85);
-  align-items: center;
-  justify-content: center;
-  font-size: 1.3rem;
-  color: #ffffff;
-}
-
-.mobile-drawer {
-  display: none;
-  position: fixed;
-  inset: var(--nav-height) 0 0 0;
-  background: rgba(5, 17, 41, 0.98);
-  backdrop-filter: blur(18px);
-  -webkit-backdrop-filter: blur(18px);
-  padding: 1.5rem 1.25rem 2.5rem;
-  z-index: 45;
-  flex-direction: column;
-  gap: 0.45rem;
-  border-top: 1px solid var(--border-subtle);
-  overflow-y: auto;
-}
-
-.mobile-drawer.open {
-  display: flex;
-}
-
-.mobile-drawer .nav-link {
-  font-size: 1.08rem;
-  padding: 0.85rem 1rem;
-  border-radius: var(--radius-sm);
-  min-height: 46px;
-  display: flex;
-  align-items: center;
-}
-
-.mobile-drawer .nav-link.active {
-  background: rgba(0, 238, 255, 0.12);
-}
-
-.mobile-drawer .nav-link::after {
-  display: none;
-}
-
 /* ================= GLOWING NEON AVATAR RING ================= */
 .neon-avatar-wrap {
   position: relative;
@@ -1346,7 +1297,6 @@ a.contact-item-value:hover {
 }
 
 @media (max-width: 920px) {
-
   .nav-links {
     display: none;
   }
@@ -1355,10 +1305,6 @@ a.contact-item-value:hover {
     margin-left: auto;
     padding: 0.42rem 0.85rem;
     font-size: 0.82rem;
-  }
-
-  .mobile-menu-btn {
-    display: inline-flex;
   }
 }
 
